@@ -71,12 +71,11 @@ relaunch/
 
 ## 🧠 Author
 
-Created by [[Antonio Blago](https://antonioblago.de/)](https://antonioblago.de)
+Created by [Antonio Blago](https://antonioblago.de/)
 Specialist in SEO automation, e-commerce data pipelines, and smart relaunch frameworks.
 
 ---
 
 ## 📬 Need help?
 
-Open an issue or reach out via [[GitHub](https://github.com/AntonioBlago)](https://github.com/AntonioBlago) or [[LinkedIn](https://www.linkedin.com/in/antonioblago/)](https://www.linkedin.com/in/antonioblago/).
-
+Open an issue or reach out via [GitHub](https://github.com/AntonioBlago) or [LinkedIn](https://www.linkedin.com/in/antonioblago/)].
